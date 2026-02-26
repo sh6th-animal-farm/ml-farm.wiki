@@ -19,5 +19,5 @@
 ## [📗 기능 명세서]()
 서비스가 제공하는 모든 기능을 정리해둔 문서입니다.
 
-## [📄 Swagger API]()
+## [📄 Swagger API](https://github.com/sh6th-animal-farm/ml-farm/wiki/Swagger-API)
 저희 팀의 Swagger API docs입니다.
